@@ -1,3 +1,6 @@
+> [!NOTE]
+> This repository is archived and no longer maintained. For current Mastra workshops, see [mastra-ai/workshops](https://github.com/mastra-ai/workshops).
+
 # Mastra Workspaces Workshop
 
 Learn how Mastra workspaces give agents the ability to work with files, execute commands, search content, and follow skills.
